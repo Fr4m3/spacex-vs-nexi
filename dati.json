@@ -1,21 +1,21 @@
 {
   "SPCX": {
-    "prezzo": 132.01,
-    "precedente": 133.59,
-    "varPct": -1.18,
-    "time": 1796418001
+    "prezzo": 128.2,
+    "precedente": 137.92,
+    "varPct": -7.05,
+    "time": 1796677200
   },
   "NEXI.MI": {
-    "prezzo": 4.374,
-    "precedente": 4.54,
-    "varPct": -3.66,
-    "time": 1796402115
+    "prezzo": 4.337,
+    "precedente": 4.532,
+    "varPct": -4.3,
+    "time": 1796661314
   },
   "RACE": {
-    "prezzo": 405.22,
-    "precedente": 414.11,
-    "varPct": -2.15,
-    "time": 1796418002
+    "prezzo": 411.41,
+    "precedente": 402.31,
+    "varPct": 2.26,
+    "time": 1796677202
   },
-  "aggiornato": "2026-12-07T02:59:56Z"
+  "aggiornato": "2026-12-08T07:25:31Z"
 }

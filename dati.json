@@ -6,10 +6,10 @@
     "time": 1797022801
   },
   "NEXI.MI": {
-    "prezzo": 4.159,
-    "precedente": 4.374,
-    "varPct": -4.92,
-    "time": 1797007108
+    "prezzo": 4.183,
+    "precedente": 4.337,
+    "varPct": -3.55,
+    "time": 1797240894
   },
   "RACE": {
     "prezzo": 409.04,
@@ -17,5 +17,5 @@
     "varPct": 0.94,
     "time": 1797022802
   },
-  "aggiornato": "2026-12-13T09:26:11Z"
+  "aggiornato": "2026-12-14T09:51:05Z"
 }
